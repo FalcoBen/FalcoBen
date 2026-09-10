@@ -1,4 +1,4 @@
-# Fahd
+# Falco
 
 Software engineering student at **1337** (Morocco, 42 Network), soon finishing Common Core. I like understanding systems from the ground up — sockets, processes, memory — rather than just using the tools built on top of them.
 
